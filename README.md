@@ -11,6 +11,7 @@ A Python-based geomatics and civil engineering pipeline for processing raw field
 * **Balanced Design Elevation:** Automatically calculates the zero-net-volume elevation ($\text{Cut} = \text{Fill}$) alongside custom design level inputs.
 * **Interactive 3D & Zero-Centered Heatmaps:** Renders interactive WebGL 3D surfaces (`Plotly`) and zero-centered `TwoSlopeNorm` Cut/Fill contour maps (`Matplotlib`).
 * **AutoCAD / Civil 3D Export:** Generates structured 3D `.dxf` drawings organized into standard CAD layers (`SURVEY_POINTS`, `CONTOUR_LINES`, `SITE_BOUNDARY`).
+* **Unlimited Point Scalability:** Powered by vectorized `NumPy` and `SciPy` routines to process datasets of any size—from small site surveys (tens of points) to dense point clouds (hundreds of thousands of points) with no hardcoded observation limits.
 
 ## Quick Start
 1. Click the **Open in Colab** badge at the top of this page (or run locally via VS Code / Jupyter after installing `requirements.txt`).
